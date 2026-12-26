@@ -19,6 +19,7 @@
 <!-- ============ 中文（以中文为准） ============ -->
 <section id="zh">
 <div class="card">
+  <!-- 12-27 晚（商店物料线）：她回「可以」加 OpenAI 写英文故事那句（12-26 22:44Z），第三、四节和表下一段中英文；百炼改写「中文故事」。 -->
   <!-- 12-27（商店物料线）：她认可故事备用 Anthropic 那句（12-26 21:53「可以」），第三节、第四节表和表下一段中英文都加了；#742 备用线路打开前要推到网页。 -->
   <!-- 12-25（商店物料线）：第三节加「只去新加坡和美国」、Apple、Inworld 写公司名和国家（阿里云不写法人名：新加坡服务是用中国站账号开的，签约主体不是阿里云新加坡公司，待核清再写）、第十二节加数据保护联系人（新加坡 PDPA、日本个人信息保护法、马来西亚 PDPA，依据 AI智能体\20261225-梦灵开放地区逐个对照）。待核：点「我已满 18 岁」时向苹果要年龄范围，结果存不存服务器，存的话第二节要加一句。 -->
   <!-- 12-24 夜（商店物料线）：加梦灵、Inworld、健康、系统功能、推送、日志期、注销路径、无广告承诺。梦灵英文名定了把英文半「Mengling」和「the companion」换成正式名；同意页清单最终版定了再核一遍；未推到网页 -->
@@ -75,7 +76,7 @@
 <div class="card">
 <h2>三、信息存在哪里</h2>
 <p>除第四节说明的情况外，你的信息都存放在园中梦租用的阿里云新加坡服务器上，备份也在新加坡，<b>不会传回中国大陆</b>。</p>
-<p>你的信息只会去这两个国家：<b>新加坡</b>（服务器、备份、写故事和梦灵回复的 AI、内容安全检查）和<b>美国</b>（把英文故事读成语音的 Inworld；主要服务出故障时临时写故事的 Anthropic；Apple 的登录和购买核验）。每家服务商做什么、拿到什么，见第四节的表。把信息交给这些服务商之前，App 会把它们的名字和所在国家列给你，请你同意（见第五节）。</p>
+<p>你的信息只会去这两个国家：<b>新加坡</b>（服务器、备份、写中文故事和梦灵回复的 AI、内容安全检查）和<b>美国</b>（写英文故事的 OpenAI；把英文故事读成语音的 Inworld；主要服务出故障时临时写故事的 Anthropic；Apple 的登录和购买核验）。每家服务商做什么、拿到什么，见第四节的表。把信息交给这些服务商之前，App 会把它们的名字和所在国家列给你，请你同意（见第五节）。</p>
 </div>
 
 <div class="card">
@@ -84,13 +85,15 @@
 <table>
 <tr><th>服务商</th><th>做什么</th><th>交给他们的内容</th><th>在哪里</th></tr>
 <tr><td>阿里云</td><td>服务器和存储</td><td>第二节里需要保存的信息</td><td>新加坡</td></tr>
-<tr><td>阿里云百炼（AI 服务）</td><td>写每日故事；写梦灵的回复；判断文字里有没有伤害自己的风险；把中文故事读成语音</td><td>梦想资料、梦想调频、你写下的文字和你对梦灵说的话；故事正文</td><td>新加坡</td></tr>
+<tr><td>阿里云百炼（AI 服务）</td><td>写中文每日故事；写梦灵的回复；判断文字里有没有伤害自己的风险；把中文故事读成语音</td><td>梦想资料、梦想调频、你写下的文字和你对梦灵说的话；故事正文</td><td>新加坡</td></tr>
 <tr><td>阿里云内容安全</td><td>检查你写下的文字是否安全（不用于训练）</td><td>你提交的文字</td><td>新加坡</td></tr>
 <tr><td>Apple</td><td>核验「通过 Apple 登录」；核对 App 内购买；你注销时撤销登录授权</td><td>登录凭证、交易凭证</td><td>美国（Apple Inc.）</td></tr>
 <tr><td>Inworld（Inworld AI）</td><td>把英文故事读成语音</td><td>英文故事的正文（可能含故事里对你的称呼）</td><td>美国</td></tr>
+<tr><td>OpenAI（ChatGPT）</td><td>写英文每日故事（你选了英文故事时）</td><td>只有写故事需要的那部分梦想和资料</td><td>美国</td></tr>
 <tr><td>Anthropic（Claude）</td><td>主要服务出故障时，临时代替它写每日故事（备用）</td><td>和平时一样，只有写故事需要的那部分梦想和资料</td><td>美国</td></tr>
 <!-- 配音切到 ElevenLabs 时加回这一行：<tr><td>ElevenLabs</td><td>把故事读成语音</td><td>写给你的故事正文</td><td>美国</td></tr> -->
 </table>
+<p>如果你选择英文故事，故事由 OpenAI（ChatGPT，美国）的模型来写，发给它的只有写故事需要的那部分梦想和资料。</p>
 <p>为了在主要服务出故障时也能按时给你写故事，我们可能会临时改用 Anthropic（Claude，美国）的模型来写。发给它的内容和平时一样，只有写故事需要的那部分梦想和资料。</p>
 <p>如果我们以后更换或新增处理你内容的 AI 服务商（例如换一家配音服务），会先更新这份政策，并在 App 里列出新的清单，请你重新同意；你不同意，我们就不会把你的内容交给它。</p>
 </div>
@@ -216,7 +219,7 @@
 <div class="card">
 <h2>3. Where your information is stored</h2>
 <p>Except as described in section 4, your information is stored on Alibaba Cloud servers in Singapore rented by Dream Garden. Backups are also kept in Singapore. <b>Your information is not transferred to mainland China.</b></p>
-<p>Your information only goes to two countries: <b>Singapore</b> (servers, backups, the AI that writes your stories and the companion's replies, and content moderation) and the <b>United States</b> (Inworld, which reads English stories aloud; Anthropic, which temporarily writes stories if our main service is down; and Apple, for sign-in and purchase checks). Section 4 shows what each provider does and receives. Before your information goes to these providers, the app lists their names and countries and asks for your consent (section 5).</p>
+<p>Your information only goes to two countries: <b>Singapore</b> (servers, backups, the AI that writes Chinese stories and the companion's replies, and content moderation) and the <b>United States</b> (OpenAI, which writes English stories; Inworld, which reads English stories aloud; Anthropic, which temporarily writes stories if our main service is down; and Apple, for sign-in and purchase checks). Section 4 shows what each provider does and receives. Before your information goes to these providers, the app lists their names and countries and asks for your consent (section 5).</p>
 </div>
 
 <div class="card">
@@ -225,13 +228,15 @@
 <table>
 <tr><th>Provider</th><th>Purpose</th><th>What they receive</th><th>Location</th></tr>
 <tr><td>Alibaba Cloud</td><td>Servers and storage</td><td>The information in section 2 that needs to be stored</td><td>Singapore</td></tr>
-<tr><td>Alibaba Cloud Model Studio (AI)</td><td>Writing your daily story; writing the companion's replies; checking text for self-harm risk; reading Chinese stories aloud</td><td>Your dream profile, dream settings, what you write and what you say to the companion; story text</td><td>Singapore</td></tr>
+<tr><td>Alibaba Cloud Model Studio (AI)</td><td>Writing your daily story in Chinese; writing the companion's replies; checking text for self-harm risk; reading Chinese stories aloud</td><td>Your dream profile, dream settings, what you write and what you say to the companion; story text</td><td>Singapore</td></tr>
 <tr><td>Alibaba Cloud Content Moderation</td><td>Checking that submitted text is safe (not used for training)</td><td>Text you submit</td><td>Singapore</td></tr>
 <tr><td>Apple</td><td>Verifying Sign in with Apple; verifying in-app purchases; revoking sign-in when you delete your account</td><td>Sign-in and transaction tokens</td><td>United States (Apple Inc.)</td></tr>
 <tr><td>Inworld (Inworld AI)</td><td>Reading English stories aloud</td><td>The text of your English stories (which may include the name the story calls you)</td><td>United States</td></tr>
+<tr><td>OpenAI (ChatGPT)</td><td>Writing your daily story in English (if you choose English stories)</td><td>Only the parts of your dreams and profile needed to write the story</td><td>United States</td></tr>
 <tr><td>Anthropic (Claude)</td><td>Temporarily writing your daily story if our main service is down (backup)</td><td>The same as usual: only the parts of your dreams and profile needed to write the story</td><td>United States</td></tr>
 <!-- Add back when voice moves to ElevenLabs: <tr><td>ElevenLabs</td><td>Reading stories aloud</td><td>Story text written for you</td><td>United States</td></tr> -->
 </table>
+<p>If you choose English stories, they are written by a model from OpenAI (ChatGPT, USA). It receives only the parts of your dreams and profile needed to write the story.</p>
 <p>To keep your stories on time when our main service is down, we may temporarily use a model from Anthropic (Claude, USA) to write them. It receives the same information as usual: only the parts of your dreams and profile needed to write the story.</p>
 <p>If we change or add an AI provider that processes your content (for example a different voice service), we will update this policy first and show the new list in the app for you to agree to again. If you do not agree, we will not send your content to that provider.</p>
 </div>
