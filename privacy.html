@@ -65,7 +65,7 @@
 <div class="card" id="zh-2">
 <h2>二、我们会处理哪些信息</h2>
 <p class="lead">只处理让故事、梦灵和账号能用起来的信息；日记、写给未来的信、梦想板图片存在你手机里，不传到我们的服务器。</p>
-<p>你写的、选的这些信息，给不给都由你决定。少给了哪样，只是用到它的功能用不了：比如不登录，换手机就找不回；不同意第五节，就写不了故事。服务器日志（见下文）是 App 连上服务器时自动记录的。</p>
+<p>你写的、选的这些信息，给不给都由你决定。少给了哪样，只是用到它的功能用不了：比如不登录，换手机就找不回；不同意第五节，就写不了故事。服务器日志（见下文）是 App 连上服务器时自动记录的；出错记录是 App 出错时自动发送的。</p>
 
 <h3>1. 账号</h3>
 <ul>
@@ -118,16 +118,17 @@
 <li>你向 Apple 申请退款时，Apple 可能会向我们了解这份会员的使用情况。我们会告诉它：会员开通了多久、按时间算用掉了多少、是否正常开通、购买前有没有免费试用，也可能说明我们是否建议退款。不包括你写下的任何内容，是否退款由 Apple 决定。不想让我们提供，可以随时写信告诉我们（见第十四节），之后就不再提供。</li>
 </ul>
 
-<h3>7. 服务器日志和防批量注册</h3>
+<h3>7. 服务器日志、出错记录和防批量注册</h3>
 <ul>
 <li>为了安全和排查故障，服务器会记下访问时间、IP 地址、访问的是哪个功能，以及内部用户编号。<b>不记你写的内容。</b></li>
+<li>App 出错时（比如页面打不开、按钮没反应、请求失败），会给我们发一条简短的出错记录：哪一页、哪个版本、什么类型的错误。里面没有你写的任何内容，也没有你的账号。为了数清有几台手机遇到同一个问题，每台手机每天换一个随机编号。这些出错记录最多保存 90 天。</li>
 <li>为了防止有人批量注册账号，新建账号时我们会把你的 IP 地址和 App 生成的设备标识做成无法还原的摘要，保存 48 小时后自动删除。这个标识只在园中梦里有效，不是广告标识，也不会用来追踪你。</li>
 </ul>
 
 <h3>8. 存在你手机里的内容</h3>
 <ul>
 <li>日记、写给未来的信、心情记录、手记里的图片和语音、梦想板图片、长河，目前都<b>存在你这台手机里</b>，不会传到我们的服务器。如果你开了 iCloud 备份，它们会跟着手机一起备份到你自己的 iCloud，由苹果按它的隐私政策保管。将来如果提供同步，我们会先更新这份政策，并在 App 里告诉你。</li>
-<li>我们不收集你的位置、通讯录和广告标识，App 里也没有装统计或崩溃上报工具。</li>
+<li>我们不收集你的位置、通讯录和广告标识，App 里也没有装第三方统计或崩溃上报工具。出错记录只有第 7 条里写的那些。</li>
 </ul>
 
 <h3>9. iPhone 系统功能</h3>
@@ -251,6 +252,7 @@
 <tr><td>使用统计记录（引导走到第几步、第一次从哪个入口进来、是否打开过会员页、哪几天打开过 App）</td><td>最多 35 天，到期自动删除；注销账号时立即删除。按天汇总出来的全体合计数字不含任何个人信息，会长期保留</td></tr>
 <tr><td>你在建议里留的邮箱</td><td>这条建议处理完就删除，最长 90 天；注销账号时一并删除</td></tr>
 <tr><td>服务器日志</td><td>约六个月（最长 190 天），到期自动删除</td></tr>
+<tr><td>App 出错记录（哪一页、哪个版本、什么类型的错误；没有你写的内容，也不关联账号）</td><td>最多 90 天，到期自动删除；数手机台数用的每日随机编号 2 天后删除</td></tr>
 <tr><td>防批量注册用的摘要</td><td>48 小时，到期自动删除</td></tr>
 <tr><td>自动风险判断的结果（只有结果类别和时间，不含你写的原文）</td><td>30 天，到期自动删除，用来在接下来几天里更小心地回应你；注销账号时去掉账号编号。其中「说过自己未满 18 岁」「苹果确认过满 18 岁」这两类保留到你注销账号，用来防止反复尝试</td></tr>
 <tr><td>安全记录（见下文）</td><td>3 年，到期自动删除</td></tr>
@@ -346,7 +348,7 @@
 <div class="card" id="en-2">
 <h2>2. What we handle</h2>
 <p class="lead">Only what makes your stories, Dreamlet and your account work. Your journal, letters to your future self and vision board images are kept on your iPhone, not on our servers.</p>
-<p>You don't have to give us any of the information you write or choose here. If you leave something out, only the features that need it won't work. For example, if you don't sign in, nothing can be restored on a new phone, and if you don't agree in section 5, stories can't be written. Server logs (below) are recorded automatically whenever the app connects to our server.</p>
+<p>You don't have to give us any of the information you write or choose here. If you leave something out, only the features that need it won't work. For example, if you don't sign in, nothing can be restored on a new phone, and if you don't agree in section 5, stories can't be written. Server logs (below) are recorded automatically whenever the app connects to our server, and error reports are sent automatically when something breaks.</p>
 
 <h3>Account</h3>
 <ul>
@@ -399,16 +401,17 @@
 <li>If you ask Apple for a refund, Apple may ask us how the membership has been used. We tell Apple how long it has been active, how much of the current period has been used, whether it was delivered and working, and whether you had a free trial before buying. We may also say whether we think a refund is appropriate. We never include anything you've written, and Apple decides whether to grant the refund. If you'd rather we didn't share this, email us at any time (see section 14) and we'll stop from then on.</li>
 </ul>
 
-<h3>Server logs and preventing bulk sign-ups</h3>
+<h3>Server logs, error reports and preventing bulk sign-ups</h3>
 <ul>
 <li>For security and troubleshooting, our server records the time of access, IP address, which feature was used, and an internal user number. <b>It does not record what you write.</b></li>
+<li>When something breaks in the app (a page won't load, a button stops working, a request fails), the app sends us a short error report: which screen, which app version, and what kind of error. It never includes anything you've written, or your account. To count how many phones hit the same problem, each phone uses a random code that changes every day. We keep these reports for up to 90 days.</li>
 <li>To stop accounts being created in bulk, when a new account is created we turn your IP address and an app-generated device identifier into a digest that cannot be reversed, and delete it automatically after 48 hours. This identifier only works inside Abloom. It is not an advertising identifier and is never used to track you.</li>
 </ul>
 
 <h3>What's kept on your iPhone</h3>
 <ul>
 <li>Your journal, letters to your future self, mood entries, photos and voice notes in your journal, vision board images and your Dream River are currently <b>kept on your iPhone</b> and are not sent to our servers. If you use iCloud Backup, they're backed up with the rest of your phone to your own iCloud, which Apple looks after under its own privacy policy. If we ever offer syncing, we will update this policy first and tell you in the app.</li>
-<li>We do not collect your location, contacts or advertising identifier, and the app contains no analytics or crash reporting tools.</li>
+<li>We do not collect your location, contacts or advertising identifier, and the app contains no third-party analytics or crash reporting tools. The only error reports are the ones described above.</li>
 </ul>
 
 <h3>iPhone system features</h3>
@@ -532,6 +535,7 @@
 <tr><td>Usage records (welcome steps reached, how you first arrived, membership page opened, days the app was opened)</td><td>At most 35 days, then deleted automatically; deleted immediately when you delete your account. Daily totals across all users contain no personal information and are kept long-term</td></tr>
 <tr><td>An email address you add to a suggestion</td><td>Deleted once we have handled the suggestion, at most 90 days; also deleted when you delete your account</td></tr>
 <tr><td>Server logs</td><td>About six months (at most 190 days), then deleted automatically</td></tr>
+<tr><td>App error reports (which screen, which version, what kind of error; nothing you wrote, not linked to your account)</td><td>Up to 90 days, then deleted automatically; the daily random codes used to count phones are deleted after 2 days</td></tr>
 <tr><td>Digests used to prevent bulk sign-ups</td><td>48 hours, then deleted automatically</td></tr>
 <tr><td>Results of our automatic risk checks (only the type of result and the time, never your words)</td><td>30 days, then deleted automatically. We use them to respond more carefully over the next few days. When you delete your account, we remove your account number from them. Two kinds are kept until you delete your account, to prevent repeated attempts: that you told Dreamlet you're under 18, and that Apple confirmed you're 18 or over</td></tr>
 <tr><td>Safety records (see below)</td><td>3 years, then deleted automatically</td></tr>
