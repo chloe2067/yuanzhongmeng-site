@@ -24,10 +24,10 @@
 <div class="card">
 <h2>一分钟看懂</h2>
 <ul>
-<li>园中梦<b>永远不放广告</b>，不卖你的信息，不追踪你（所以也没有需要响应的「请勿追踪」信号）。</li>
+<li>园中梦<b>不卖你的信息，也不追踪你</b>（所以也没有需要响应的「请勿追踪」信号）。</li>
 <li>你写下的梦想、和梦灵的聊天，可能说到你的心情、心理状态和身边的人。我们只用它们给你写故事、陪你聊天和做安全检查。</li>
 <li>交给哪几家 AI 服务、它们在哪个国家，第四节逐家写明。App 会先列给你看，<b>你同意了才发</b>，可以随时撤回。</li>
-<li>我们<b>不拿你的内容训练任何 AI 模型</b>，我们用的服务商也都承诺不拿去训练。</li>
+<li>我们<b>不拿你的内容训练任何 AI 模型</b>。</li>
 <li>你的信息存在<b>新加坡</b>，只在新加坡和美国处理。新加坡的服务器和部分 AI 服务由阿里云在中国大陆的公司提供，信息放在它们的新加坡机房（见第六节）。</li>
 <li>日记、写给未来的信、梦想板图片存在你的手机里，不会传到我们的服务器。</li>
 <li>你可以随时在 App 里注销账号，我们会删除你的资料、故事和对话。</li>
@@ -158,7 +158,7 @@
 <tr><th>服务商</th><th>做什么</th><th>交给他们的内容</th><th>信息在哪里处理</th></tr>
 <tr><td>阿里云（阿里云计算有限公司，中国大陆公司）</td><td>服务器和存储</td><td>第二节里需要保存的信息</td><td>新加坡</td></tr>
 <tr><td>阿里云百炼（AI 服务；通义云启（杭州）信息技术有限公司，中国大陆公司）</td><td>写中文每日故事；把中英文故事读成语音；写宇宙回信（你同意由 AI 写时）；判断文字里有没有危险；梦灵的主要服务出故障时，临时代写梦灵的回复；在香港、澳门写梦灵的回复和英文每日故事，也做那里的聊天翻译检查</td><td>梦想资料、心愿调频和你写下的文字；故事正文；你写给宇宙的信；需要做风险判断的那段话；写梦灵回复时（临时代写或在港澳），和发给 Anthropic 的一样</td><td>新加坡</td></tr>
-<tr><td>阿里云内容安全（阿里云计算有限公司，中国大陆公司）</td><td>检查你写下的文字是否安全（不用于训练）</td><td>你提交的文字</td><td>新加坡</td></tr>
+<tr><td>阿里云内容安全（阿里云计算有限公司，中国大陆公司）</td><td>检查你写下的文字是否安全</td><td>你提交的文字</td><td>新加坡</td></tr>
 <tr><td>微软 Azure（AI 语音）</td><td>主要配音服务出故障时，临时把故事读成语音</td><td>故事正文</td><td>新加坡</td></tr>
 <tr><td>Anthropic（Claude）</td><td>写梦灵的回复，以及把其他语言的聊天翻成中文做安全检查（香港、澳门除外）；主要服务出故障时，临时代替写每日故事（备用，香港、澳门不用）</td><td>梦灵：这段对话最近的内容、梦灵记住的相关的事，以及你允许梦灵参考的资料（比如你的梦想）。翻译检查：需要翻译的那条消息和梦灵的回复。备用写故事：只有写故事需要的那部分梦想和资料</td><td>美国</td></tr>
 <tr><td>OpenAI（ChatGPT）</td><td>写英文每日故事（你选了英文故事时；香港、澳门除外）</td><td>只有写故事需要的那部分梦想和资料</td><td>美国</td></tr>
@@ -168,11 +168,11 @@
 <p>为了在主要服务出故障时也能按时给你写故事，我们可能会临时改用 Anthropic（Claude，美国）的模型来写。发给它的内容和平时一样，只有写故事需要的那部分梦想和资料。香港、澳门不用这个备用。</p>
 
 <h3>这些服务商怎样对待你的信息</h3>
-<p>它们都只能按我们的要求处理你的信息，并且承诺不拿你的内容训练它们的模型：</p>
+<p>它们都只能按我们的要求处理你的信息：</p>
 <ul>
 <li>阿里云百炼：处理完通常 30 天内删除；被安全检查拦下的内容最长保留 2 年。</li>
 <li>Anthropic：通常 30 天内删除；被它的安全系统标记的对话最长保留 2 年，安全评分最长 7 年。</li>
-<li>OpenAI：用于防滥用的记录最长保留 30 天。提前写好故事时用到的批量处理文件，处理完成后我们会立即删除。</li>
+<li>OpenAI：用于防滥用的记录最长保留 30 天。提前写好故事时用到的批量处理文件，取回结果后我们就删掉，一次没删成的下一轮再删。</li>
 <li>Apple：按 Apple 自己的隐私政策处理登录和购买信息。</li>
 </ul>
 <p>法律另有要求时，它们可能保留更久。</p>
@@ -205,7 +205,7 @@
 <li><b>美国</b>：写梦灵回复和备用写故事的 Anthropic；写英文故事的 OpenAI；Apple 的登录和购买核验。</li>
 </ul>
 <p>在香港、澳门，你写的内容不会发给这两家美国的 AI 服务商，故事和梦灵都由新加坡的阿里云百炼来写；Apple 的登录和购买核验照常。</p>
-<p>新加坡有全国性的个人信息保护法（《个人数据保护法》，PDPA）。美国没有一部和欧盟、日本、韩国同等的全国性个人信息保护法。所以发到美国的服务商时，我们只发完成那一项功能必需的内容，不附带你的账号编号等身份信息（你自己在内容里写的除外），并且只用承诺不拿数据训练模型的服务商。你用到对应功能时，内容会通过加密连接实时发过去。你可以在 App 里撤回同意，撤回后就不再发送。</p>
+<p>新加坡有全国性的个人信息保护法（《个人数据保护法》，PDPA）。美国没有一部和欧盟、日本、韩国同等的全国性个人信息保护法。所以发到美国的服务商时，我们只发完成那一项功能必需的内容，不附带你的账号编号等身份信息（你自己在内容里写的除外）。你用到对应功能时，内容会通过加密连接实时发过去。你可以在 App 里撤回同意，撤回后就不再发送。</p>
 <p><b>阿里云的公司在中国大陆</b>：新加坡的服务器、存储和内容安全检查由阿里云计算有限公司提供，阿里云百炼由通义云启（杭州）信息技术有限公司提供。这些服务我们都选了新加坡机房；按阿里云的服务协议，你的信息就在那里存放和处理，它们只能照我们的指示使用，未经授权不拿来训练模型。</p>
 <p>中国有全国性的个人信息保护法（《个人信息保护法》，2021 年施行）。同时，中国的网络安全法、数据安全法和国家情报法要求企业配合国家安全机关和公安机关的工作，所以中国公司处理的信息有可能被这些机关调取。因此我们只用阿里云的新加坡机房，只交给它们完成功能必需的内容。</p>
 </div>
@@ -213,7 +213,7 @@
 <div class="card" id="zh-7">
 <h2>七、我们怎样了解你的喜好</h2>
 <p class="lead">只用来调整你自己的故事，你看得到、能删、能关。</p>
-<p>我们会根据你对故事的反馈、收藏和是否读完，推测你更喜欢哪类故事，只用来调整你自己的故事，不会用于别人，也不会提供给第三方。你可以在「心愿调频」的「我们觉得你喜欢」里看到这些推测，逐条否定、全部清空或关闭；注销账号时一并删除。</p>
+<p>我们会根据你对故事的反馈、收藏和是否读完，推测你更喜欢哪类故事，只用来调整你自己的故事，不用于别人，也不提供给第三方。你可以在「心愿调频」的「我们觉得你喜欢」里看到这些推测，逐条否定、全部清空或关闭；注销账号时一并删除。</p>
 </div>
 
 <div class="card" id="zh-8">
@@ -309,12 +309,12 @@
 <div class="card">
 <h2>At a glance</h2>
 <ul>
-<li>Abloom will <b>never show ads</b>. We don't sell your information and we don't track you (so there is no "Do Not Track" signal for us to respond to).</li>
+<li>Abloom <b>doesn't sell your information or track you</b> (so there is no "Do Not Track" signal for us to respond to).</li>
 <li>Your dreams and your chats with Dreamlet may touch on your mood, your state of mind and the people in your life. We use them only to write your stories, to chat with you and to keep you safe.</li>
 <li>Section 4 names every AI provider we use and the country it is in. The app shows you this list first, <b>sends nothing until you agree</b>, and lets you withdraw at any time.</li>
-<li>We <b>never use your content to train AI models</b>, and the providers we use have committed not to either.</li>
+<li>We <b>don't use your content to train AI models</b>.</li>
 <li>Your information is stored in <b>Singapore</b> and only processed in Singapore and the United States. Our Singapore servers and some AI services come from Alibaba Cloud companies based in mainland China, using their Singapore data centres (see section 6).</li>
-<li>Your journal, letters to your future self and vision board images are kept on your iPhone and never sent to our servers.</li>
+<li>Your journal, letters to your future self and vision board images are kept on your iPhone and aren't sent to our servers.</li>
 <li>You can delete your account in the app at any time, and we will delete your profile, stories and conversations.</li>
 <li>Abloom is for <b>adults (18+)</b>. It is not a medical or therapy service. If you may be in danger, we show you local crisis hotlines.</li>
 </ul>
@@ -363,9 +363,9 @@
 <ul>
 <li>Dream profile: your answers to the welcome questions, the dreams you write and how you imagine your life. Used to write your daily story, and saved so you can restore it on a new phone.</li>
 <li>Your choices in "Tune Your Stories": what you would like to hear more of, and what to avoid. Used to adjust future stories.</li>
-<li>Your feedback on stories, suggestions you send us, and content you report. Used to improve stories and to handle inappropriate content. When you send a suggestion you may add an email address so we can reply. We use it only to answer that suggestion, never for marketing, and never share it with anyone.</li>
+<li>Your feedback on stories, suggestions you send us, and content you report. Used to improve stories and to handle inappropriate content. When you send a suggestion you may add an email address so we can reply. We use it only to answer that suggestion. We don't use it for marketing or share it with anyone.</li>
 <li>The text and voice of your daily stories, stored on our server so you can listen again. You can choose English or Chinese stories in Settings.</li>
-<li>My Safety Plan: the reminders you write for yourself, things that help when you're struggling, and people you'd like to contact. You choose whether to save it to your account. Once it's saved, you can open it on a new phone or your iPad. Only you can see it. We never send it to AI or share it with anyone; before it's saved to your account, it gets a single content check on our own server. You can edit or clear it at any time.</li>
+<li>My Safety Plan: the reminders you write for yourself, things that help when you're struggling, and people you'd like to contact. You choose whether to save it to your account. Once it's saved, you can open it on a new phone or your iPad. Only you can see it. We don't send it to AI or share it with anyone; before it's saved to your account, it gets a single content check on our own server. You can edit or clear it at any time.</li>
 </ul>
 
 <h3>Letters to the universe</h3>
@@ -383,7 +383,7 @@
 <li>Dreamlet (梦灵) is the AI companion in your garden. Your chats, and the things it remembers (only what you choose to share), are stored <b>encrypted</b> on our server in Singapore so it can pick up where you left off.</li>
 <li>Dreamlet's replies are written by a model from Anthropic (Claude, USA). In Hong Kong and Macao, they're written by a model from Alibaba Cloud Model Studio (Singapore). Section 4 explains what is sent. Dreamlet is currently available only in some countries and regions.</li>
 <li>You can see, edit, pause or delete its memories at any time. Chats and memories are deleted when you delete your account.</li>
-<li>Health information (such as allergies or foods you avoid): we keep it long-term only after Dreamlet asks and you tap "Save". It is labelled as health information, and you can view or delete it at any time in "What Dreamlet Remembers". Anything you mention in passing is used only within that conversation and is deleted with it. We never keep mental-health diagnoses, information about sex or reproduction, body-weight numbers or dieting long-term.</li>
+<li>Health information (such as allergies or foods you avoid): we keep it long-term only after Dreamlet asks and you tap "Save". It is labelled as health information, and you can view or delete it at any time in "What Dreamlet Remembers". Anything you mention in passing is used only within that conversation and is deleted with it. We don't keep mental-health diagnoses, information about sex or reproduction, body-weight numbers or dieting long-term.</li>
 <li>Every message goes through content moderation and a risk check (section 8).</li>
 <li>If you write in a language our safety checks don't yet cover directly, Dreamlet first translates your message and its reply into Chinese and runs the safety checks again. The translation is done by the same provider that writes Dreamlet's replies (section 4).</li>
 </ul>
@@ -393,22 +393,22 @@
 <li>Which stories you start and finish, what you save, and how long you listen. Used to prepare your next story, restore your favourites, and measure how long the voice takes to be ready.</li>
 <li>How far you get in the first-time welcome steps, how you first arrived (for example from a shared link or the App Store), whether you opened the membership page, and which days you opened the app. Used only to improve the product; we look at totals across all users, not at individuals.</li>
 <li>Your settings: voice, speed, story language, time zone, reminder time and 21-day plan progress.</li>
-<li>Language: the language your phone is set to and the one you use in Abloom. We keep only the language itself (such as English or Traditional Chinese), not your country or region. It's saved with your settings and used only to count how many people use each language each day. We look at totals, never at any one person.</li>
+<li>Language: the language your phone is set to and the one you use in Abloom. We keep only the language itself (such as English or Traditional Chinese), not your country or region. It's saved with your settings and used only to count how many people use each language each day. We look only at totals, not at any one person.</li>
 <li>Notifications: if you allow them, Apple gives Abloom on this phone a push token that only works for our app. We store it with your phone's language setting (such as en-US) and the app version, and use it only to send your reminders and "your story is ready" alerts, in Chinese or English depending on your phone's language. We delete it when you turn off notifications, sign out or delete your account.</li>
 </ul>
 
 <h3>Purchases</h3>
 <ul>
 <li>When you buy a membership in the app, we verify the transaction with Apple to activate the membership, restore purchases and handle refunds. We also keep the subscription status Apple sends us, such as whether it started as a free trial and when auto-renew was turned off, and use it to count trials and renewals in total. We don't look at any one person.</li>
-<li>Payment is handled by Apple. We never see your card number or your Apple Account password.</li>
-<li>If you ask Apple for a refund, Apple may ask us how the membership has been used. We tell Apple how long it has been active, how much of the current period has been used, whether it was delivered and working, and whether you had a free trial before buying. We may also say whether we think a refund is appropriate. We never include anything you've written, and Apple decides whether to grant the refund. If you'd rather we didn't share this, email us at any time (see section 14) and we'll stop from then on.</li>
+<li>Payment is handled by Apple. We don't see your card number or your Apple Account password.</li>
+<li>If you ask Apple for a refund, Apple may ask us how the membership has been used. We tell Apple how long it has been active, how much of the current period has been used, whether it was delivered and working, and whether you had a free trial before buying. We may also say whether we think a refund is appropriate. We don't include anything you've written, and Apple decides whether to grant the refund. If you'd rather we didn't share this, email us at any time (see section 14) and we'll stop from then on.</li>
 </ul>
 
 <h3>Server logs, error reports and preventing bulk sign-ups</h3>
 <ul>
 <li>For security and troubleshooting, our server records the time of access, IP address, which feature was used, and an internal user number. <b>It does not record what you write.</b></li>
-<li>When something breaks in the app (a page won't load, a button stops working, a request fails), the app sends us a short error report: which screen, which app version, and what kind of error. It never includes anything you've written, or your account. To count how many phones hit the same problem, each phone uses a random code that changes every day. We keep these reports for up to 90 days.</li>
-<li>To stop accounts being created in bulk, when a new account is created we turn your IP address and an app-generated device identifier into a digest that cannot be reversed, and delete it automatically after 48 hours. This identifier only works inside Abloom. It is not an advertising identifier and is never used to track you.</li>
+<li>When something breaks in the app (a page won't load, a button stops working, a request fails), the app sends us a short error report: which screen, which app version, and what kind of error. It doesn't include anything you've written, or your account. To count how many phones hit the same problem, each phone uses a random code that changes every day. We keep these reports for up to 90 days.</li>
+<li>To stop accounts being created in bulk, when a new account is created we turn your IP address and an app-generated device identifier into a digest that cannot be reversed, and delete it automatically after 48 hours. This identifier only works inside Abloom. It isn't an advertising identifier and isn't used to track you.</li>
 </ul>
 
 <h3>What's kept on your iPhone</h3>
@@ -419,8 +419,8 @@
 
 <h3>iPhone system features</h3>
 <ul>
-<li>Widgets, the Lock Screen, Dynamic Island, Siri, Shortcuts, Focus and Apple Watch only use what is already on your phone (such as today's story, your dreams and your Dream River), passed directly between your iPhone and Apple Watch. There's one exception. To show "your story is ready" on the Lock Screen and in Dynamic Island, the app sends us this phone's Live Activity push token, its language setting, the Lock Screen style you picked and a cover number (a picture chosen from your first dream's category). We treat these like the notification push token above and delete them when you turn off Live Activities, sign out or delete your account. What you say to Siri is handled by Apple, and we never receive it.</li>
-<li>Apple Health: if you allow it, Abloom saves the time of a finished breathing exercise or guided meditation as Mindful Minutes in the Health app. We only write these minutes and never read any of your Health data, and we never upload it or store it in iCloud. You can turn off Abloom's access in the Health app at any time.</li>
+<li>Widgets, the Lock Screen, Dynamic Island, Siri, Shortcuts, Focus and Apple Watch only use what is already on your phone (such as today's story, your dreams and your Dream River), passed directly between your iPhone and Apple Watch. There's one exception. To show "your story is ready" on the Lock Screen and in Dynamic Island, the app sends us this phone's Live Activity push token, its language setting, the Lock Screen style you picked and a cover number (a picture chosen from your first dream's category). We treat these like the notification push token above and delete them when you turn off Live Activities, sign out or delete your account. What you say to Siri is handled by Apple, and we don't receive it.</li>
+<li>Apple Health: if you allow it, Abloom saves the time of a finished breathing exercise or guided meditation as Mindful Minutes in the Health app. We only write these minutes. We don't read any of your Health data, upload it or store it in iCloud. You can turn off Abloom's access in the Health app at any time.</li>
 </ul>
 </div>
 
@@ -430,7 +430,7 @@
 <p>The dreams you write, your feedback on stories and your chats with Dreamlet may reveal your mental and emotional state, your physical health, your relationships or sexual orientation, or your religious or spiritual beliefs. Many laws treat this as sensitive information. Here is how we handle it:</p>
 <ul>
 <li>We process it only after you agree to share your content with AI services, and only to write your stories, to chat with you and to check whether you may be in danger.</li>
-<li>We never use it for advertising or marketing, never sell it, never use it to train AI models, and never use it to work out who you are.</li>
+<li>We don't use it for advertising or marketing, sell it, use it to train AI models, or use it to work out who you are.</li>
 <li>We don't build a separate mental-health or health profile about you.</li>
 <li>You can withdraw consent, delete conversations or delete your account at any time.</li>
 </ul>
@@ -443,7 +443,7 @@
 <tr><th>Provider</th><th>Purpose</th><th>What they receive</th><th>Where it's processed</th></tr>
 <tr><td>Alibaba Cloud (Alibaba Cloud Computing Co., Ltd., a mainland China company)</td><td>Servers and storage</td><td>The information in section 2 that needs to be stored</td><td>Singapore</td></tr>
 <tr><td>Alibaba Cloud Model Studio (AI; Tongyi Yunqi (Hangzhou) Information Technology Co., Ltd., a mainland China company)</td><td>Writing your daily story in Chinese; reading Chinese and English stories aloud; writing replies to your letters to the universe (if you agree to AI-written replies); checking text for signs of danger; writing Dreamlet's replies temporarily if its main service is down; in Hong Kong and Macao, writing Dreamlet's replies and English daily stories, and translating chats for safety checks</td><td>Your dream profile, your choices in "Tune Your Stories" and what you write; story text; your letters to the universe; the text that needs a risk check; when writing Dreamlet's replies (as a stand-in, or in Hong Kong and Macao), the same as is sent to Anthropic</td><td>Singapore</td></tr>
-<tr><td>Alibaba Cloud Content Moderation (Alibaba Cloud Computing Co., Ltd., a mainland China company)</td><td>Checking that submitted text is safe (not used for training)</td><td>Text you submit</td><td>Singapore</td></tr>
+<tr><td>Alibaba Cloud Content Moderation (Alibaba Cloud Computing Co., Ltd., a mainland China company)</td><td>Checking that submitted text is safe</td><td>Text you submit</td><td>Singapore</td></tr>
 <tr><td>Microsoft Azure (AI speech)</td><td>Reading your story aloud if our main voice service is down</td><td>The story text</td><td>Singapore</td></tr>
 <tr><td>Anthropic (Claude)</td><td>Writing Dreamlet's replies, and translating chats in other languages into Chinese for safety checks (except in Hong Kong and Macao); temporarily writing your daily story if our main service is down (backup, not used in Hong Kong or Macao)</td><td>For Dreamlet: the recent part of that conversation, the related things Dreamlet remembers, and the material you allow Dreamlet to use (such as your dreams). For translation checks: the message that needs translating and Dreamlet's reply. For backup stories: only the parts of your dreams and profile needed to write the story</td><td>United States</td></tr>
 <tr><td>OpenAI (ChatGPT)</td><td>Writing your daily story in English (if you choose English stories; except in Hong Kong and Macao)</td><td>Only the parts of your dreams and profile needed to write the story</td><td>United States</td></tr>
@@ -453,11 +453,11 @@
 <p>To keep your stories on time when our main service is down, we may temporarily use a model from Anthropic (Claude, USA) to write them. It receives the same information as usual: only the parts of your dreams and profile needed to write the story. This backup isn't used in Hong Kong or Macao.</p>
 
 <h3>How these providers treat your information</h3>
-<p>They may process your information only as we instruct, and have committed not to use your content to train their models:</p>
+<p>They may process your information only as we instruct:</p>
 <ul>
 <li>Alibaba Cloud Model Studio: usually deleted within 30 days of processing; content stopped by safety checks may be kept for up to 2 years.</li>
 <li>Anthropic: usually deleted within 30 days; conversations flagged by its safety systems may be kept for up to 2 years, and its safety scores for up to 7 years.</li>
-<li>OpenAI: records kept for abuse monitoring are kept for up to 30 days. When we write stories ahead of time in batches, we delete the batch files as soon as processing is finished.</li>
+<li>OpenAI: records kept for abuse monitoring are kept for up to 30 days. When we write stories ahead of time in batches, we delete the batch files once we have the results. If a deletion fails, we try again on the next run.</li>
 <li>Apple: sign-in and purchase information is handled under Apple's own privacy policy.</li>
 </ul>
 <p>They may keep it longer where the law requires.</p>
@@ -482,7 +482,7 @@
 
 <div class="card" id="en-6">
 <h2>6. Where it is stored and which countries it goes to</h2>
-<p class="lead">Stored in Singapore and only processed in Singapore and the United States, never on servers in mainland China. Alibaba Cloud's services come from its companies in mainland China.</p>
+<p class="lead">Stored in Singapore and only processed in Singapore and the United States, not on servers in mainland China. Alibaba Cloud's services come from its companies in mainland China.</p>
 <p>Except as described in section 4, your information is stored on Alibaba Cloud servers in Singapore rented by Abloom. Backups are also kept in Singapore. <b>It is not stored on servers in mainland China.</b></p>
 <p>Your information is only processed in two countries:</p>
 <ul>
@@ -490,7 +490,7 @@
 <li><b>United States</b>: Anthropic, which writes Dreamlet's replies and backup stories; OpenAI, which writes English stories; and Apple, for sign-in and purchase checks.</li>
 </ul>
 <p>In Hong Kong and Macao, nothing you write is sent to these two US AI providers. Your stories and Dreamlet are handled by Alibaba Cloud Model Studio in Singapore. Apple still handles sign-in and purchase checks.</p>
-<p>Singapore has a national data protection law (the Personal Data Protection Act, PDPA). The United States does not have a national data protection law equivalent to those in the EU, Japan or Korea. So when we send information to providers in the US, we send only what that feature needs, without your account number or other identifying details (except anything you write yourself), and only to providers that have committed not to train their models on it. Content is sent in real time over an encrypted connection when you use the feature. You can withdraw consent in the app, and we will stop sending it.</p>
+<p>Singapore has a national data protection law (the Personal Data Protection Act, PDPA). The United States does not have a national data protection law equivalent to those in the EU, Japan or Korea. So when we send information to providers in the US, we send only what that feature needs, without your account number or other identifying details (except anything you write yourself). Content is sent in real time over an encrypted connection when you use the feature. You can withdraw consent in the app, and we will stop sending it.</p>
 <p><b>Alibaba Cloud's companies are in mainland China.</b> Our Singapore servers, storage and content moderation are provided by Alibaba Cloud Computing Co., Ltd., and Alibaba Cloud Model Studio by Tongyi Yunqi (Hangzhou) Information Technology Co., Ltd. We chose Singapore data centres for all of these services. Under Alibaba Cloud's service agreements, your information is stored and processed there, handled only as we instruct, and not used to train models without permission.</p>
 <p>China has a national data protection law (the Personal Information Protection Law, in force since 2021). Its Cybersecurity Law, Data Security Law and National Intelligence Law also require companies to cooperate with state security and public security authorities, so those authorities may be able to obtain information that Chinese companies handle. That's why we only use Alibaba Cloud's Singapore data centres and give them only what each feature needs.</p>
 </div>
@@ -498,20 +498,20 @@
 <div class="card" id="en-7">
 <h2>7. How we learn what you like</h2>
 <p class="lead">Used only to adjust your own stories. You can see it, delete it and turn it off.</p>
-<p>Based on your feedback, favourites and whether you finish stories, we infer which kinds of stories you prefer. This is used only to adjust your own stories, never for anyone else, and is not shared with third parties. You can see these inferences under "We Think You'll Like" in "Tune Your Stories", reject them one by one, clear them or turn them off. They are deleted when you delete your account.</p>
+<p>Based on your feedback, favourites and whether you finish stories, we infer which kinds of stories you prefer. This is used only to adjust your own stories, not for anyone else, and is not shared with third parties. You can see these inferences under "We Think You'll Like" in "Tune Your Stories", reject them one by one, clear them or turn them off. They are deleted when you delete your account.</p>
 </div>
 
 <div class="card" id="en-8">
 <h2>8. Safety and AI-generated content</h2>
-<p class="lead">Abloom and Dreamlet are AI, not medical care or therapy. If you may be in danger we show you crisis hotlines, but we never contact anyone on your behalf.</p>
+<p class="lead">Abloom and Dreamlet are AI, not medical care or therapy. If you may be in danger we show you crisis hotlines, but we don't contact anyone on your behalf.</p>
 <ul>
 <li>If what you write suggests a risk of harm to yourself or someone else, we do not write a story as usual and instead show you crisis hotlines. This check is automatic and may be wrong. <b>It is not a medical service</b> and does not replace professional help.</li>
 <li>Dreamlet is an AI, not a person, and not counselling or therapy. If something you say in a chat suggests you may be in danger, it does not reply as usual and shows you care and local crisis hotlines instead.</li>
 <li>For up to 24 hours after that, Dreamlet responds more carefully: no advice, just company and ways to get help. If you tap "That's not what I meant" and nothing else in that time points to danger, this ends early.</li>
 <li>If you think the check got it wrong, write to us and the operator will personally review that decision and reply.</li>
-<li>We don't know your real name, phone number or location, so if you may be in danger we will not, and cannot, contact your family, the police or emergency services for you. Instead we show you local crisis hotlines, and it's your choice whether to call. Hotlines are chosen from your phone's region setting; we never read your location.</li>
+<li>We don't know your real name, phone number or location, so if you may be in danger we will not, and cannot, contact your family, the police or emergency services for you. Instead we show you local crisis hotlines, and it's your choice whether to call. Hotlines are chosen from your phone's region setting; we don't read your location.</li>
 <li>For exactly what Dreamlet does when there's a sign of danger, and which helplines it shows, see the <a href="safety.html#en">Dreamlet Safety &amp; Crisis Protocol</a>.</li>
-<li><b>Abloom uses generative AI.</b> Your daily stories and Dreamlet's replies are written by generative AI, and the story voices and most narration in the app are AI-synthesised voices, not a person reading. These are labelled "AI-generated" in the app. AI content may be inaccurate; please treat it as companionship and inspiration, not as medical, legal or financial advice.</li>
+<li><b>Abloom uses generative AI.</b> Your daily stories and Dreamlet's replies are written by generative AI, and the story voices and most narration in the app are AI-synthesised voices, not a person reading. The app shows an "AI-generated" label. AI content may be inaccurate; please treat it as companionship and inspiration, not as medical, legal or financial advice.</li>
 </ul>
 </div>
 
@@ -541,7 +541,7 @@
 <tr><td>Server logs</td><td>About six months (at most 190 days), then deleted automatically</td></tr>
 <tr><td>App error reports (which screen, which version, what kind of error; nothing you wrote, not linked to your account)</td><td>Up to 90 days, then deleted automatically; the daily random codes used to count phones are deleted after 2 days</td></tr>
 <tr><td>Digests used to prevent bulk sign-ups</td><td>48 hours, then deleted automatically</td></tr>
-<tr><td>Results of our automatic risk checks (only the type of result and the time, never your words)</td><td>30 days, then deleted automatically. We use them to respond more carefully over the next few days. When you delete your account, we remove your account number from them. Two kinds are kept until you delete your account, to prevent repeated attempts: that you told Dreamlet you're under 18, and that Apple confirmed you're 18 or over</td></tr>
+<tr><td>Results of our automatic risk checks (only the type of result and the time, not your words)</td><td>30 days, then deleted automatically. We use them to respond more carefully over the next few days. When you delete your account, we remove your account number from them. Two kinds are kept until you delete your account, to prevent repeated attempts: that you told Dreamlet you're under 18, and that Apple confirmed you're 18 or over</td></tr>
 <tr><td>Safety records (see below)</td><td>3 years, then deleted automatically</td></tr>
 <tr><td>Backups</td><td>Made once a day; the latest 14 are kept (about two weeks). Deleted content disappears completely as old backups are replaced, within about two weeks</td></tr>
 </table>
@@ -562,8 +562,8 @@
 <h2>12. Minors</h2>
 <p class="lead">For adults (18+) only. There is no exception for parental consent.</p>
 <p>Abloom is for people aged 18 and over. If we learn that a minor is using it, we will stop processing their information and delete it. If someone tells Dreamlet they are under 18, it explains that the app is for adults and pauses the chat.</p>
-<p>Where the law requires it (for example, in some US states), we ask Apple whether you're 18 or over when you open the app. We also ask Apple once the first time you open Dreamlet. Either way, you choose whether to share this in Apple's prompt, and we only see whether you're 18 or over, never your date of birth or any ID. If Apple tells us you're under 18 when you open the app, it stops at an information page that only shows ways to get help. If it happens when you open Dreamlet, Dreamlet is paused.</p>
-<p>If Dreamlet is paused and you tap "I'm 18 or older", the app asks Apple whether you are 18 or over (you choose whether to share this in Apple's prompt). We only receive whether you are over 18 and how Apple confirmed it, never your date of birth or any ID. We keep a short record of each check (time and result) to prevent repeated attempts.</p>
+<p>Where the law requires it (for example, in some US states), we ask Apple whether you're 18 or over when you open the app. We also ask Apple once the first time you open Dreamlet. Either way, you choose whether to share this in Apple's prompt, and we only see whether you're 18 or over, not your date of birth or any ID. If Apple tells us you're under 18 when you open the app, it stops at an information page that only shows ways to get help. If it happens when you open Dreamlet, Dreamlet is paused.</p>
+<p>If Dreamlet is paused and you tap "I'm 18 or older", the app asks Apple whether you are 18 or over (you choose whether to share this in Apple's prompt). We only receive whether you are over 18 and how Apple confirmed it, not your date of birth or any ID. We keep a short record of each check (time and result) to prevent repeated attempts.</p>
 </div>
 
 <div class="card" id="en-13">
